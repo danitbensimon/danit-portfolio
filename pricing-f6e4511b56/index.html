@@ -377,6 +377,9 @@ footer .brand { font-size: 26px; }
 #bundle .grid3 > .pkg { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
 .grid3 > .pkg .dots-list { align-content: start; } .grid3 > .pkg .price { margin-top: 0; align-self: start; }
 @media (max-width: 1000px) { #offer .grid3 > .pkg, #packages .grid3 > .pkg, #bundle .grid3 > .pkg { grid-row: auto; grid-template-rows: none; } }
+/* fit narrow desktops */
+.deck { grid-template-columns: minmax(0,1fr); }
+@media (max-width: 1240px) { .slide { aspect-ratio: auto; } }
 </style>
 
 <main class="deck">
