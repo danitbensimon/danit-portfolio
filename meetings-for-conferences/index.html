@@ -1,11 +1,5 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Meetings for Conferences | Danit Ben Simon</title>
-<meta name="description" content="Deliver positive ROI from your conferences with 1:1 meetings with your target accounts.">
-<link rel="canonical" href="https://danitbensimon.com/meetings-for-conferences/">
-
+<!doctype html><html lang="en"><head><meta charset=utf8><link rel="icon" href="/assets/favicon.ico"><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Conference Meetings Program</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600;700&display=swap">
@@ -126,6 +120,22 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .cs .result { border: 2px solid var(--gold); background: var(--result-bg); }
 .res-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px; }
 .cs .result .stat { font-size: 36px; font-weight: 600; line-height: 1.25; } .cs .result .stat .n { display: block; font-size: 84px; font-weight: 700; line-height: 1; color: var(--gold); margin-bottom: 10px; } .cs .result .stat .n.n-sm { font-size: 50px; line-height: 1.1; }
+
+/* equal card sizes */
+@media (min-width: 1001px) { .grid5, .grid2 { grid-auto-rows: 1fr; } }
+
+@media (min-width: 1001px) { .flow-node { grid-template-rows: auto auto 1fr; } .flow-node h3 { min-height: 2.4em; display: flex; align-items: center; } .flow-card { height: 100%; } }
+
+.cs-how { display: grid; gap: 12px; padding-top: 18px; border-top: 4px solid var(--gold); }
+.cs-how h3 { font-size: 32px; font-weight: 700; line-height: 1.1; color: var(--gold); }
+
+
+/* calendar proof */
+.proof { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 40px; align-items: stretch; }
+.proof-text { display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+.proof-img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 0 0; border-radius: 18px; border: 2px solid var(--card-line); box-shadow: var(--card-shadow); background: #FFFFFF; }
+.proof-note { font-size: 24px; color: var(--soft); }
+@media (max-width: 1000px) { .proof { grid-template-columns: 1fr; } .proof-img { height: auto; } }
 
 /* detail rows */
 .rows { display: grid; border-top: 2px solid var(--card-line); }
@@ -257,9 +267,6 @@ footer .brand { font-size: 26px; }
   .flow-node .flow-badge { grid-row: span 2; }
 }
 </style>
-</head>
-<body>
-
 
 
 <style>
@@ -318,6 +325,62 @@ footer .brand { font-size: 26px; }
   .top .btn { font-size: 18px; padding: 10px 14px; } .brand { font-size: 20px; }
   footer .brand { font-size: 20px; }
 }
+
+/* pricing structure */
+.price-bar { display: flex; height: 64px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+.price-bar .seg { display: flex; align-items: center; padding: 0 22px; font-size: 24px; font-weight: 600; white-space: nowrap; }
+.price-bar .seg.setup { flex: 0 0 24%; background: var(--panel); color: var(--soft); border-right: 3px solid var(--navy); }
+.price-bar .seg.meet { flex: 1; background: var(--gold); color: var(--navy); }
+.price-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.price-grid .panel.deal { border-color: var(--gold); background: var(--result-bg); }
+.price-note { font-size: 24px; color: var(--soft); }
+@media (max-width: 1000px) { .price-grid { grid-template-columns: 1fr; } .price-bar .seg.setup { flex-basis: 34%; } }
+@media (max-width: 560px) { .price-bar { height: 56px; } .price-bar .seg { font-size: 18px; padding: 0 12px; } .price-note { font-size: 18px; } }
+
+/* cards with their own depth, distinct from the navy slide */
+.panel, .qa, .flow-card { background: linear-gradient(155deg, #4A37B0 0%, #31258A 42%, #1F1A5E 100%); border: 1px solid rgba(240,197,106,.38); box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 20px 40px rgba(0,0,0,.45); color: var(--white); }
+.panel h3, .qa h3 { color: var(--gold); }
+.panel p, .qa p, .panel .kick, .panel .dots-list li, .flow-card .dots-list li { color: var(--white); }
+.panel .dots-list { border-top-color: rgba(255,255,255,.18); }
+.panel .dots-list li b, .flow-card .dots-list li b { color: var(--gold); }
+.panel .dots-list li::before, .flow-card .dots-list li::before { background: var(--gold); }
+.panel.deal, .price-grid .panel.deal, .flow-node.goal .flow-card { background: linear-gradient(155deg, #F6D48E 0%, #F0C56A 45%, #D9A23E 100%); border-color: transparent; }
+.panel.deal h3, .panel.deal p, .panel.deal .kick, .panel.deal .dots-list li, .flow-node.goal .flow-card .dots-list li { color: var(--navy); }
+.panel.deal .dots-list li b { color: var(--navy); font-weight: 700; }
+.panel.deal .dots-list { border-top-color: rgba(15,16,53,.2); }
+.panel.deal .dots-list li::before, .flow-node.goal .flow-card .dots-list li::before { background: var(--navy); }
+
+/* package prices on dark cards */
+.pkg .price { color: var(--white); border-top: 1px solid rgba(255,255,255,.18); }
+.pkg .price small { color: var(--soft); } .pkg .price small b { color: var(--gold); }
+
+.panel.deal .tagline, .panel.deal .was { color: #5A3A00; }
+.pkg h3 .was { font-size: 26px; }
+#packages .kick { font-size: 40px; font-weight: 700; color: var(--white); }
+
+
+/* no element in the slide navy: bar segment and icon circles use the card gradient */
+.price-bar .seg.setup { background: linear-gradient(155deg, #4A37B0 0%, #31258A 42%, #1F1A5E 100%); color: var(--white); border-right: 3px solid var(--gold); }
+.price-bar { border-color: rgba(240,197,106,.38); }
+.flow-badge, .chip, .tile, .planner { background: linear-gradient(155deg, #4A37B0 0%, #31258A 42%, #1F1A5E 100%); }
+.pkg .tagline { color: var(--purple-text); font-weight: 700; }
+/* package rows line up across cards */
+#offer .grid3, #packages .grid3, #bundle .grid3 { row-gap: 14px; }
+.price-note b { color: var(--gold); }
+.save-badge { position: absolute; top: 14px; right: 40px; width: 176px; height: 176px; border-radius: 50%; display: grid; place-content: center; text-align: center; gap: 4px; padding: 14px; background: linear-gradient(155deg, #F6D48E 0%, #F0C56A 45%, #D9A23E 100%); color: var(--navy); box-shadow: 0 18px 36px rgba(0,0,0,.45); transform: rotate(-8deg); }
+.save-badge b { font-size: 32px; font-weight: 700; line-height: 1.05; }
+.save-badge span { font-size: 20px; font-weight: 600; line-height: 1.2; }
+@media (max-width: 1000px) { .save-badge { position: static; transform: none; width: 180px; height: 180px; } }
+
+#offer .grid3 > .pkg { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+#packages .grid3 > .pkg { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+#bundle .grid3 > .pkg { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+.grid3 > .pkg .dots-list { align-content: start; } .grid3 > .pkg .price { margin-top: 0; align-self: start; }
+@media (max-width: 1000px) { #offer .grid3 > .pkg, #packages .grid3 > .pkg, #bundle .grid3 > .pkg { grid-row: auto; grid-template-rows: none; } }
+/* fit narrow desktops */
+.deck { grid-template-columns: minmax(0,1fr); }
+@media (max-width: 1240px) { .slide { aspect-ratio: auto; } }
+.in-link { color: var(--gold); font-weight: 600; border-bottom: 2px solid var(--gold); }
 </style>
 
 <main class="deck">
@@ -326,8 +389,8 @@ footer .brand { font-size: 26px; }
   <div class="cover-grid">
     <div class="cover-text">
       <span class="brand cover-brand">Danit Ben Simon</span>
-      <h1>Walk Into Flagship Events <span class="big">With Pipeline</span></h1>
-      <p class="sub">Deliver <span class="g">positive&nbsp;ROI</span> from your conferences.</p>
+      <h1>Walk Into Every Event <span class="big">With Pipeline</span></h1>
+      <p class="sub">Deliver <span class="g">Positive&nbsp;ROI</span> From Any Conference.</p>
       <div class="cover-contact"><a href="tel:+972546890011">+972-54-689-0011</a><a href="https://danitbensimon.com" target="_blank" rel="noopener">danitbensimon.com</a></div>
     </div>
     <img class="cover-photo" src="cover-attendees.jpg" alt="Conference attendees with name badges talking on an expo floor" width="720" height="1280">
@@ -337,46 +400,94 @@ footer .brand { font-size: 26px; }
 <section class="slide" id="offer">
   <div class="head">
     <h2>Meetings With Your <span class="g">Target Accounts</span></h2>
-    <p class="lead">Book 1:1 meetings with your target accounts before, during and after your event.</p>
+    <p class="lead">Book 1:1 Meetings With Your Target Accounts Before, During And After Your Event.</p>
   </div>
   <div class="body grid3">
-    <div class="panel">
+    <div class="panel pkg">
       <h3>Pre-Event</h3>
-      <div class="kick">Phone, LinkedIn and email</div>
+      <div class="kick">Phone, LinkedIn And Email</div>
       <ul class="dots-list">
+        <li><b>12 weeks</b> of outreach before your event</li>
         <li>Brief interview and a simple offer</li>
         <li>Call scripts, LinkedIn DMs and emails for your approval</li>
-        <li>Trained callers make <b>100 call attempts per hour</b></li>
-        <li>LinkedIn DMs from your LinkedIn accounts</li>
-        <li>Calendar invites and reminders so contacts show up</li>
+        <li><b>Professional callers</b></li>
+        <li><b>92%</b> show rate with reminders and calls</li>
       </ul>
     </div>
-    <div class="panel">
+    <div class="panel pkg">
       <h3>Event Week</h3>
-      <div class="kick">On-site</div>
+      <div class="kick">On-Site</div>
       <ul class="dots-list">
-        <li>Meetings booked on the spot with attendees on the expo floor and at sessions</li>
-        <li>A rep on the expo floor brings attendees to your booth</li>
+        <li><b>Booth babes</b> bring prospects to your sales team, with or without a booth</li>
         <li>Reminders by phone, email and WhatsApp</li>
-        <li>Daily meeting report</li>
       </ul>
     </div>
-    <div class="panel">
+    <div class="panel pkg">
       <h3>Post-Event</h3>
-      <div class="kick">"We missed you" campaign</div>
+      <div class="kick">"We Missed You" Campaign</div>
       <ul class="dots-list">
-                <li>Outreach on 4 channels to target accounts you didn't meet</li>
-        <li>Outreach starts the day after your event</li>
+        <li>Contacts who canceled or ran out of time at the event move to a <b>Zoom meeting</b> while momentum is high</li>
+        <li>We keep calling contacts on your list who <b>didn&#39;t answer</b> before the event</li>
+        <li>Outreach on 4 channels to target accounts you didn't meet</li>
+        <li><b>1 month</b> of outreach, starting the day after your event</li>
         <li>Weekly meeting report</li>
       </ul>
     </div>
   </div>
 </section>
 
+<section class="slide" id="pkg-pre">
+  <div class="head">
+    <h2>Pre-Event <span class="g">Meeting Booking</span></h2>
+    <p class="lead">We Book 1:1 Meetings With Your Target Accounts Before Your Event.</p>
+  </div>
+  <div class="body">
+    <dl class="rows">
+      <div class="row"><dt>When</dt><dd><b>12 weeks</b> of outreach before your event</dd></div>
+      <div class="row"><dt>Channels</dt><dd>Phone, LinkedIn and email, from local US numbers and new sending domains we warm up</dd></div>
+      <div class="row"><dt>Messaging</dt><dd>A brief interview turns your offer into a call script, LinkedIn DMs and emails that you approve</dd></div>
+      <div class="row"><dt>Callers</dt><dd><b>Professional callers</b> with a live call coach</dd></div>
+      <div class="row"><dt>Show Rate</dt><dd><b>92%</b> of booked meetings show up, with reminders and calls</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="slide" id="pkg-event">
+  <div class="head">
+    <h2>Event Week <span class="g">On-Site Booking</span></h2>
+    <p class="lead">We Bring Prospects To Your Sales Team During The Event.</p>
+  </div>
+  <div class="body">
+    <dl class="rows">
+      <div class="row"><dt>When</dt><dd>Event week, on-site</dd></div>
+      <div class="row"><dt>How</dt><dd>Our <b>booth babes</b> bring prospects from the expo floor and sessions to your sales team</dd></div>
+      <div class="row"><dt>No Booth Needed</dt><dd>Your sales team meets prospects <b>with or without a booth</b></dd></div>
+      <div class="row"><dt>Reminders</dt><dd>Reminders go out by phone, email and WhatsApp</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="slide" id="pkg-post">
+  <div class="head">
+    <h2>Post-Event <span class="g">Follow-Up Campaign</span></h2>
+    <p class="lead">We Reach Accounts You Didn&#39;t Meet With A &quot;We Missed You&quot; Campaign.</p>
+  </div>
+  <div class="body">
+    <dl class="rows">
+      <div class="row"><dt>When</dt><dd><b>1 month</b> of outreach, starting the day after your event</dd></div>
+      <div class="row"><dt>Missed Meetings</dt><dd>Contacts who canceled or ran out of time at the event move to a <b>Zoom meeting</b> while momentum is high</dd></div>
+      <div class="row"><dt>Unreached Contacts</dt><dd>We keep calling contacts on your list who <b>didn&#39;t answer</b> before the event</dd></div>
+      <div class="row"><dt>Channels</dt><dd>Outreach on <b>4 channels</b> to target accounts you didn&#39;t meet</dd></div>
+      <div class="row"><dt>Reports</dt><dd>You get a <b>weekly</b> meeting report</dd></div>
+    </dl>
+  </div>
+</section>
+
+
 <section class="slide" id="case">
   <div class="head">
-    <h2>Case Study <span class="g h2-sub">B2B Software Service at AWS re:Invent 2026</span></h2>
-    <p class="lead">This B2B software service has worked with 300+ B2B tech companies since 2020.</p>
+    <h2>Case Study <span class="g h2-sub">B2B Software Service At AWS re:Invent 2026</span></h2>
+    <p class="lead">This B2B Software Service Has Worked With 300+ B2B Tech Companies Since 2020.</p>
   </div>
   <div class="body">
     <div class="ba">
@@ -386,7 +497,6 @@ footer .brand { font-size: 26px; }
           <li>The company booked its own meetings for its previous conference. Results were poor, and it considered canceling conferences altogether.</li>
           <li>The company spent <b>$50K+</b> on tickets, flights and dinners for the event, without a booth.</li>
           <li>Most contacts had never heard of the company.</li>
-          <li><b>60%</b> of phone numbers on the list went to voicemail.</li>
         </ul>
       </div>
       <span class="ba-arrow" aria-hidden="true">&rarr;</span>
@@ -399,13 +509,32 @@ footer .brand { font-size: 26px; }
         </div>
       </div>
     </div>
+    <div class="cs-how">
+      <h3>Our Approach</h3>
+      <ul class="dots-list">
+        <li>We contacted a list of confirmed <b>re:Invent attendees</b>.</li>
+        <li>The offer was a meeting at the <b>restaurant inside the main conference hotel</b>, so contacts found it easy to say yes.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="calendar">
+  <div class="proof">
+    <div class="proof-text">
+      <h2>Client Calendar <span class="g h2-sub">During AWS re:Invent Week</span></h2>
+      <ul class="dots-list">
+        <li>Back-to-back meetings from <b>10 AM to 5 PM</b>, Monday to Thursday.</li>
+      </ul>
+    </div>
+    <img class="proof-img" src="client-calendar.jpg" alt="Client's Outlook calendar for 30 Nov to 4 Dec 2026, filled with meetings from 10 AM to 5 PM Monday to Thursday" width="1600" height="1486">
   </div>
 </section>
 
 <section class="slide" id="scenarios">
   <div class="head">
     <h2>Meetings to Expect From <span class="g">Your Next Event</span></h2>
-    <p class="lead">These scenarios are based on 2 packages or more.</p>
+    <p class="lead">These Scenarios Are Based On 2 Packages Or More.</p>
   </div>
   <div class="body">
     <div class="sc">
@@ -422,8 +551,8 @@ footer .brand { font-size: 26px; }
     <h2>Pre-Event Booking <span class="g">Advantages</span></h2>
   </div>
   <div class="body grid5">
-    <div class="panel"><h3>Pay per Held Meeting</h3><p>You pay per held meeting with a qualified lead, so no-shows carry no fee.</p></div>
-    <div class="panel"><h3>4x Results With Phone</h3><p>Calls book 4x the meetings of email and LinkedIn, and a live call coach shows callers the next line to say.</p></div>
+    <div class="panel"><h3>4x Results With Phone</h3><p>Calls book <b>4x the meetings</b> of email and LinkedIn, and a live call coach shows callers the next line to say.</p></div>
+    <div class="panel"><h3>Pay per Held Meeting</h3><p>You pay for held meetings with qualified leads, so no-shows carry no fee.</p></div>
     <div class="panel"><h3>Enterprise Marketing Experience</h3><p>A B2B marketer with 8 years at companies that sell to enterprise writes your script.</p></div>
     <div class="panel"><h3>Brand Protection</h3><p>Messages are simple and precise, with no AI slop or buzzwords, so contacts understand the offer and want to meet.</p></div>
     <div class="panel"><h3>Track Record of Success</h3><p>The founder, Danit Ben Simon, led demand gen and ABM at Vendict, InfiniGrow, Walnut.io and K2view, and generated $300M in revenue in 3 years.</p></div>
@@ -433,7 +562,7 @@ footer .brand { font-size: 26px; }
 <section class="slide" id="keys">
   <div class="head">
     <h2>Meeting Booking <span class="g">Framework</span></h2>
-    <p class="lead">For a campaign to succeed, you need these 3 things, in this order.</p>
+    <p class="lead">For A Campaign To Succeed, You Need These 3 Things, In This Order.</p>
   </div>
   <div class="body">
     <div class="flow">
@@ -449,7 +578,7 @@ footer .brand { font-size: 26px; }
       </div>
       <div class="flow-node">
         <div class="flow-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="flow-num">3</span></div>
-        <h3>A Simple Call Script</h3>
+        <h3>A Cialdini Call Script</h3>
         <div class="flow-card"><ul class="dots-list"><li>A short pitch for contacts who&#39;ve never heard of you</li><li>Ready answers to objections</li></ul></div>
       </div>
       <div class="flow-node goal">
@@ -467,11 +596,11 @@ footer .brand { font-size: 26px; }
   </div>
   <div class="body">
     <div class="timeline">
-      <div class="tl"><span class="when">14 weeks out</span><h3>Brief Interview</h3><p>Your offer becomes a simple script, DMs and emails.</p></div>
+      <div class="tl"><span class="when">14 weeks out</span><h3>Brief Interview</h3><p>Your offer becomes a call script built on Cialdini&#39;s principles, plus DMs and emails.</p></div>
       <div class="tl"><span class="when">14 to 12 weeks out</span><h3>Setup</h3><p>New sending domains warm up, local US numbers go live and your target list is final.</p></div>
       <div class="tl"><span class="when">12 to 8 weeks out</span><h3>Team Prep</h3><p>Callers train on your approved scripts with a live call coach.</p></div>
       <div class="tl"><span class="when">8 to 1 weeks out</span><h3>Outreach</h3><p>Your accounts get 1:1 meeting invites on 4 channels.</p></div>
-      <div class="tl"><span class="when">Event week</span><h3>On-Site Booking</h3><p>Attendees on the expo floor get booked on the spot, with reminders.</p></div>
+      <div class="tl"><span class="when">Event week</span><h3>On-Site Booking</h3><p>Booth babes bring prospects from the expo floor to your sales team.</p></div>
       <div class="tl"><span class="when">Day after event</span><h3>Post-Event Outreach</h3><p>Accounts you missed get 1:1 meeting invites on 4 channels.</p></div>
     </div>
   </div>
@@ -479,45 +608,45 @@ footer .brand { font-size: 26px; }
 
 <section class="slide" id="scope">
   <div class="head">
-    <h2>Included and <span class="g">Add-Ons</span></h2>
+    <h2>Pay for <span class="g">Held Meetings</span></h2>
   </div>
-  <div class="body grid2">
-    <div class="panel">
-      <h3>Included</h3>
-      <ul class="dots-list">
-        <li>Campaign brief on your offer, ICP and target accounts</li>
-        <li>Domain purchase and email warmup</li>
-        <li>LinkedIn account management</li>
-        <li>Local US phone numbers</li>
-        <li>Call scripts, LinkedIn DMs and email workflows you approve before launch</li>
-        <li>Trained callers with live call coach software</li>
-        <li>Outreach on 4 channels</li>
-        <li>Calendar management, reminders and weekly report</li>
-      </ul>
+  <div class="body">
+    <div class="price-bar" role="img" aria-label="A small share of the cost goes to set-up and most goes to held meetings"><span class="seg setup">Set-up</span><span class="seg meet">Held meetings, most of your investment</span></div>
+    <div class="price-grid">
+      <div class="panel">
+        <h3>Setup Fee</h3>
+        <div class="kick">Before Outreach Starts</div>
+        <ul class="dots-list">
+          <li>Email domains and warmup</li>
+          <li>LinkedIn infrastructure and account setup</li>
+          <li>Writing scripts, DMs and emails</li>
+          <li>Your first <b>3</b> held meetings are included</li>
+        </ul>
+      </div>
+      <div class="panel deal">
+        <h3>Per Held Meeting</h3>
+        <div class="kick">Most Of Your Investment</div>
+        <ul class="dots-list">
+          <li>You pay per held meeting with a qualified lead</li>
+          <li>Lower rate per meeting above <b>30</b> meetings</li>
+          <li>No-shows carry <b>no fee</b></li>
+          <li>Covers callers, outreach on 4 channels and reminders</li>
+        </ul>
+      </div>
     </div>
-    <div class="panel">
-      <h3>Add-Ons</h3>
-      <ul class="dots-list">
-        <li><b>List building.</b> ICP contacts going to the event, or your own list</li>
-        <li><b>Enrichment.</b> Work emails and direct phones</li>
-      </ul>
-    </div>
+    <p class="price-note">List building and enrichment are optional add-ons.</p>
   </div>
 </section>
-
 <section class="slide" id="about">
   <div class="body about">
-    <div class="photo"><img src="headshot.png" alt="Danit Ben Simon" width="520" height="520"></div>
+    <div class="photo"><img src="headshot.png?v=5" alt="Danit Ben Simon" width="520" height="520"></div>
     <div class="head">
       <h2>About <span class="g">Danit Ben Simon</span></h2>
       <ul class="dots-list">
-        <li>Spent <b>8 years</b> in B2B marketing at companies that sell to enterprise.</li>
-        <li>Led demand gen and ABM at Vendict, InfiniGrow, Walnut.io and K2view.</li>
-        <li>Generated <b>$300M</b> in revenue in 3 years for B2B startups that target enterprise accounts.</li>
-        <li>Reached <b>$10M ARR in 6 months</b> with 3 marketers and AI agents.</li>
-        <li>Booked <b>3 meetings a day</b> per client from email, LinkedIn and calls.</li>
-        <li>Grew meeting volume <b>50%</b> in a quarter at Vendict.</li>
-        <li>Earned an MBA from Bar-Ilan University.</li>
+        <li><b>8 years</b> in B2B marketing.</li>
+        <li>Led BDR efforts and ABM at Vendict, InfiniGrow, Walnut.io and K2view.</li>
+        <li>In-demand conference host on <b>AI in marketing</b> and how to book meetings in today&#39;s market.</li>
+        <li>Founder of <a class="in-link" href="https://www.mycmoclub.com" target="_blank" rel="noopener">CMO Club</a>, an invite-only community for senior B2B marketers.</li>
       </ul>
       <div class="cta-row cta-gap"><a class="btn" href="https://meetings-eu1.hubspot.com/dben-simon" target="_blank" rel="noopener">Book a call</a></div>
     </div>
@@ -529,7 +658,7 @@ footer .brand { font-size: 26px; }
     <h2><span class="g">Q&amp;A</span></h2>
   </div>
   <div class="body grid2">
-    <div class="qa"><h3>Will Meetings Be With My ICP?</h3><p>Yes. The brief sets your target accounts and what makes a lead qualified, and a meeting counts when a qualified lead shows up.</p></div>
+    <div class="qa"><h3>Do I Pay for Booked Meetings With No-Shows?</h3><p>No. You pay per held meeting with a qualified lead, so no-shows carry no fee.</p></div>
     <div class="qa"><h3>Will Outreach Hurt My Brand?</h3><p>You approve the scripts, DMs and email workflows before launch, and outreach stops for anyone who declined or already said yes.</p></div>
     <div class="qa"><h3>Do I Need a Booth?</h3><p>No. You can meet contacts at a dinner you host, in a private meeting near the venue or at your booth.</p></div>
     <div class="qa"><h3>Will Contacts Show Up?</h3><p>Reminders go out by phone, email and WhatsApp, and a meeting counts when the contact shows up.</p></div>
@@ -540,7 +669,7 @@ footer .brand { font-size: 26px; }
   <div class="body">
     <div class="head">
       <h2>Lock Campaign Dates for <span class="g">Your Next Flagship Event</span></h2>
-      <p class="lead">Book a call now so your next event is packed with meetings.</p>
+      <p class="lead">Book A Call Now So Your Next Event Is Packed With Meetings.</p>
       <div class="cta-row cta-gap"><a class="btn" href="https://meetings-eu1.hubspot.com/dben-simon" target="_blank" rel="noopener">Book a call</a><a class="btn-link" href="tel:+972546890011">+972-54-689-0011 <span class="ar">&rarr;</span></a></div>
     </div>
   </div>
@@ -548,8 +677,6 @@ footer .brand { font-size: 26px; }
 
 </main>
 
-<footer><a class="brand" href="/">Danit Ben Simon</a><div class="foot-links"><a class="btn-link" href="tel:+972546890011">+972-54-689-0011</a><a class="btn-link" href="https://danitbensimon.com" target="_blank" rel="noopener">danitbensimon.com <span class="ar">&rarr;</span></a></div></footer>
+<footer><span class="brand">Danit Ben Simon</span><div class="foot-links"><a class="btn-link" href="tel:+972546890011">+972-54-689-0011</a><a class="btn-link" href="https://danitbensimon.com" target="_blank" rel="noopener">danitbensimon.com <span class="ar">&rarr;</span></a></div></footer>
 
-
-</body>
-</html>
+</body></html>
