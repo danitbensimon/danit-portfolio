@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" type="image/png" sizes="180x180" href="/assets/favicon-180.png" />
+<link rel="shortcut icon" href="/assets/favicon.ico" />
+<title>First-Party Intent Data: Build a Flywheel That Books Meetings</title>
+<meta name="description" content="Build a first-party intent data flywheel from LinkedIn likes, profile visits, site visits and email replies, with a scoring table." />
+<meta name="author" content="Danit Ben Simon" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://danitbensimon.com/blogs/first-party-intent-data-flywheel/" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Danit Ben Simon" />
+<meta property="og:title" content="First-Party Intent Data Flywheel: LinkedIn Likes To Meetings" />
+<meta property="og:description" content="Build a first-party intent data flywheel from LinkedIn likes, profile visits, site visits and email replies, with a scoring table." />
+<meta property="og:url" content="https://danitbensimon.com/blogs/first-party-intent-data-flywheel/" />
+<meta property="og:image" content="https://danitbensimon.com/blogs/first-party-intent-data-flywheel/cover.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://danitbensimon.com/blogs/first-party-intent-data-flywheel/#post", "headline": "First-Party Intent Data Flywheel: LinkedIn Likes To Meetings", "description": "Build a first-party intent data flywheel from LinkedIn likes, profile visits, site visits and email replies, with a scoring table.", "image": "https://danitbensimon.com/blogs/first-party-intent-data-flywheel/cover.jpg", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "en-US", "author": {"@type": "Person", "@id": "https://danitbensimon.com/#danit", "name": "Danit Ben Simon", "url": "https://danitbensimon.com/"}, "mainEntityOfPage": "https://danitbensimon.com/blogs/first-party-intent-data-flywheel/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blogs", "item": "https://danitbensimon.com/blogs/"}, {"@type": "ListItem", "position": 2, "name": "First-Party Intent Data Flywheel: LinkedIn Likes To Meetings", "item": "https://danitbensimon.com/blogs/first-party-intent-data-flywheel/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a LinkedIn like first-party intent data?", "acceptedAnswer": {"@type": "Answer", "text": "A like on your own post is, in practice, since it happened on content you control. LinkedIn owns the platform, so save the signal in your CRM."}}, {"@type": "Question", "name": "How much traffic does a flywheel need?", "acceptedAnswer": {"@type": "Answer", "text": "You can start with a few posts a week and 20 to 30 ICP reactions. At that size you can review names by hand."}}, {"@type": "Question", "name": "How fast should outreach follow a signal?", "acceptedAnswer": {"@type": "Answer", "text": "Same day for pricing page visits, and within a week for likes and profile visits."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261018c">
+<style>
+.blog-wrap{max-width:1120px;margin:0 auto;padding:56px 24px 80px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:56px;align-items:start}
+.post .crumb{font-size:15px;color:var(--muted)}.post .crumb a{color:inherit}
+.post h1{font-family:Marcellus,serif;font-weight:400;font-size:46px;line-height:1.1;margin:14px 0 10px}
+.post .meta{color:var(--muted);font-size:15px;margin-bottom:28px}
+.post img.cover{width:100%;border-radius:16px;display:block;margin:0 0 32px}
+.post h2{font-family:Marcellus,serif;font-weight:400;font-size:30px;line-height:1.2;margin:44px 0 14px;scroll-margin-top:100px}
+.post p,.post li{font-size:19px;line-height:1.7}
+.post p{margin:0 0 18px}.post ul,.post ol{margin:0 0 18px 22px}.post li{margin:0 0 8px}
+.post table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:18px}
+.post td,.post th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.post blockquote{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:0 0 20px;font-size:19px;line-height:1.6}
+.post blockquote cite{display:block;font-style:normal;color:var(--muted);font-size:16px;margin-top:6px}
+.post .copy{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 14px;font-size:18px;line-height:1.6}
+.post .cta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-top:40px}
+.post a.go{font-weight:500}
+.side{align-self:stretch;display:flex;flex-direction:column;gap:20px}
+.side .sticky{position:sticky;top:120px}
+.side .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px}
+.side h3{font-family:Marcellus,serif;font-weight:400;font-size:22px;margin:0 0 12px;line-height:1.25}
+.side .toc a{display:block;font-size:15px;color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.side .toc a:last-child{border-bottom:0}.side .toc a:hover{color:var(--text)}
+.side p{font-size:16px;line-height:1.55;margin:0 0 14px}
+.side img{width:100%;margin:0 0 12px}
+.side .sbtn{display:block;text-align:center;background:#1f1f1f;color:#fff;border-radius:10px;padding:12px 14px;font-size:16px;text-decoration:none;border:0;width:100%;cursor:pointer;font-family:inherit}
+.side label{display:block;font-size:14px;color:var(--muted);margin:0 0 4px}
+.side input,.side select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 12px;font-family:inherit}
+.lm-form .msg{font-size:14px;margin:8px 0 0}.lm-form .msg.err{color:#B42318}
+.lm-form .note{font-size:14px;color:var(--muted);margin:8px 0 0}
+.lm-form .done-box{display:none}.lm-form.done .done-box{display:block}.lm-form.done .fields,.lm-form.done button[type=submit],.lm-form.done .note{display:none}
+.lm-form .done-box h3{font-size:20px}
+.bloglist{max-width:1120px;margin:0 auto;padding:56px 24px 80px}
+.bloglist h1{font-family:Marcellus,serif;font-weight:400;font-size:46px;margin-bottom:28px}
+.bloglist .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card-post{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none}
+.card-post .thumb{aspect-ratio:1200/627;background:#111;display:flex;align-items:center;justify-content:center}
+.card-post .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card-post div.txt{padding:20px 24px}
+.card-post h2{font-family:Marcellus,serif;font-weight:400;font-size:26px;margin:0 0 6px}.card-post p{font-size:16px;color:var(--muted);margin:0;line-height:1.55}
+@media (max-width:900px){.blog-wrap{grid-template-columns:1fr;gap:32px}.side .sticky{position:static}.bloglist .grid{grid-template-columns:1fr}.post h1{font-size:36px}}
+
+.post .crumb,.post .meta,.side .toc a,.side p,.side .sbtn{font-size:18px}.post a:not(.btn){color:var(--accent);text-decoration:underline;text-underline-offset:3px}.post .crumb a{color:inherit;text-decoration:none}
+.post h3{font-family:Marcellus,serif;font-weight:400;font-size:23px;margin:26px 0 8px}
+.short{font-size:21px!important;line-height:1.6!important}
+.tw{overflow-x:auto;margin:0 0 18px}.post .tw table{min-width:520px;margin:0}
+figure.viz{margin:26px 0 32px;padding:0}figure.viz h3{margin:0 0 4px;font-size:25px}.viz .sub2{font-size:18px;color:var(--muted);margin:0 0 20px}.viz figcaption{font-size:18px;color:var(--muted);margin-top:16px;line-height:1.5}
+.bar{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;align-items:center;margin:0 0 12px;font-size:18px;line-height:1.3}.bar .t{display:flex;align-items:center;gap:12px}.bar i{display:block;height:28px;border-radius:0 4px 4px 0;background:var(--accent);min-width:3px}.bar.low i{background:#A9B4B2}.bar b{font-weight:500;white-space:nowrap;font-size:20px}
+.pair{margin:0 0 26px}.pair h4{font-size:20px;font-weight:500;margin:0 0 10px;font-family:inherit}
+.fly{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;counter-reset:f;list-style:none;margin:0!important}.fly li{border-top:4px solid var(--accent);padding-top:12px;font-size:18px!important;line-height:1.45!important;position:relative;margin:0!important}.fly li b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:23px;margin-bottom:4px}
+.loop{display:flex;align-items:center;gap:12px;font-size:18px;color:var(--accent);margin-top:18px;font-weight:500}
+.post .cta .btn{margin-top:6px}.post .cta h2{margin-top:0}
+@media(max-width:900px){.blog-wrap{grid-template-columns:minmax(0,1fr)!important}.fly{grid-template-columns:1fr;gap:18px}}
+@media(max-width:560px){.bar{grid-template-columns:1fr;gap:4px}.blog-wrap{padding:36px 18px 60px}.post h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Danit Ben Simon</a>
+    <nav><ul>
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/gtm-tools/">GTM Tools</a></li>
+      <li><a href="/meetings-for-conferences/">Meetings for Conferences</a></li>
+      <li><a href="/blogs/" aria-current="page">Blogs</a></li>
+      <li><a href="/#about">About</a></li>
+    </ul></nav>
+    <a class="btn btn-primary" href="https://meetings-eu1.hubspot.com/dben-simon">Book a call</a>
+  </div>
+</header>
+<div class="blog-wrap">
+<main class="post"><article>
+<p class="crumb"><a href="/blogs/">Blogs</a></p>
+<h1>First-Party Intent Data Flywheel: LinkedIn Likes To Meetings</h1>
+<p class="meta">Danit Ben Simon · December 30, 2026 · Intent data</p>
+<p class="short">First-party intent data is the buying interest people show on channels you own or run: your website, your emails, your CRM and your LinkedIn posts. A flywheel turns that interest into outreach, then uses what you learn to create more of it.</p><h2 id="flywheel-in-5-steps">Flywheel In 5 Steps</h2><figure class="viz"><ol class="fly"><li><b>Publish</b>Posts on the problem target accounts have</li><li><b>Capture</b>Likes, comments, profile visits, site visits</li><li><b>Score</b>ICP fit first, then signal strength</li><li><b>Reach</b>Phone, LinkedIn and email, matched to the signal</li><li><b>Learn</b>Objections and yeses become next posts</li></ol><div class="loop">&#8635; Learn feeds Publish, and the next round starts with better data</div></figure><h2 id="first-second-and-third-party-intent">First, Second And Third-Party Intent</h2><div class="tw"><table><thead><tr><th>Type</th><th>Source</th><th>Examples</th></tr></thead><tbody><tr><td>1st party</td><td>Your own channels</td><td>Post likes and comments, profile visits, pricing page views, email replies, stalled deals</td></tr><tr><td>2nd party</td><td>A partner's channels</td><td>Event attendee lists, review site activity, partner communities</td></tr><tr><td>3rd party</td><td>Public and market data</td><td>Engagement with competitor posts, funding, hiring, new leaders</td></tr></tbody></table></div><p>First-party data is the smallest set and the warmest. Nobody else has it. Use second and third-party signals to fill the list when your own audience is still small.</p><h2 id="signals-to-capture">Signals To Capture</h2><ul><li><b>Likes and comments on your posts.</b> A comment with a question beats 10 likes. Save the person, the company and the topic.</li><li><b>LinkedIn profile visits.</b> Someone who reads a post and then opens your profile is checking who you are.</li><li><b>Website visits.</b> Pricing, case study and comparison pages show more intent than the blog.</li><li><b>Email replies and clicks.</b> Even "not now" is a date for the calendar.</li><li><b>CRM history.</b> Stalled deals, Closed Lost and champions who changed jobs.</li></ul><p>People who like your competitors' posts are third-party signals. They belong in the same list with a lower score. Details are in <a href="/blogs/linkedin-intent-signals/">LinkedIn intent signals</a>.</p><h2 id="scoring-table">Scoring Table</h2><p>Here's a starting point. Check ICP fit first, because a perfect signal from the wrong company is noise. Then add points and adjust them after 30 days of results.</p><div class="tw"><table><thead><tr><th>Signal</th><th>Points</th><th>Action</th></tr></thead><tbody><tr><td>Visited the pricing page</td><td>10</td><td>Call the same day</td></tr><tr><td>Commented on your post</td><td>8</td><td>Reply, then message about the topic</td></tr><tr><td>Visited your profile twice</td><td>6</td><td>Connect with a short note</td></tr><tr><td>Liked a competitor's post</td><td>5</td><td>Call with a comparison angle</td></tr><tr><td>Liked your post</td><td>4</td><td>Connect, no pitch</td></tr><tr><td>Opened an email</td><td>1</td><td>Wait for a second signal</td></tr></tbody></table></div><p>At 10 points or more an account gets a call. Between 5 and 9 it gets LinkedIn outreach. Lower scores stay in the content audience.</p><h2 id="outreach-by-signal">Outreach By Signal</h2><p>Mention the topic and skip the tracking. "I saw you visited my profile" makes people uncomfortable.</p><div class="copy"><b>Liked your post:</b> Hi [Name], a lot of [role]s reacted to the post on [topic]. Is [problem] on your list this quarter?</div><div class="copy"><b>Engaged with a competitor:</b> Hi [Name], I work with teams comparing [category] tools. What would make you switch from what you have?</div><h2 id="learning-loop">Learning Loop</h2><p>The wheel turns when outreach feeds content. After each week of calls, take the objection that came up most and write a post that answers it. In a recent US campaign "send me an email" was the most common objection in calls that booked. The <a href="/blogs/sdr-as-a-service/#response-chart">numbers on how to answer it</a> became the chart in my SDR guide, and people who react to it can join the list.</p><h2 id="privacy-and-platform-rules">Privacy And Platform Rules</h2><p>Respect consent choices on your site and opt-outs in email. LinkedIn restricts automated collection, so check a tool against its terms before you connect it to your account. US state privacy laws differ, so ask counsel before you combine personal data from several sources.</p><h2 id="faq">FAQ</h2><h3>Is a LinkedIn like first-party intent data?</h3><p>A like on your own post is, in practice, since it happened on content you control. LinkedIn owns the platform, so save the signal in your CRM.</p><h3>How much traffic does a flywheel need?</h3><p>You can start with a few posts a week and 20 to 30 ICP reactions. At that size you can review names by hand.</p><h3>How fast should outreach follow a signal?</h3><p>Same day for pricing page visits, and within a week for likes and profile visits.</p><h2 id="related">Related Reading</h2><ul><li><a href="/blogs/linkedin-intent-signals/">LinkedIn Intent Signals</a></li><li><a href="/blogs/sdr-as-a-service/">SDR As A Service</a></li><li><a href="/blogs/growth-as-a-service/">Growth As A Service</a></li></ul><div class="cta"><h2>Book Meetings With US Buyers</h2><p>Bring your ICP and current funnel to a free 15-minute call. We'll pick the first signal to work on.</p><p><a class="btn btn-primary" href="https://meetings-eu1.hubspot.com/dben-simon">Book a call</a></p></div>
+</article></main>
+<aside class="side"><div class="box toc"><h3>On This Page</h3><a href="#flywheel-in-5-steps">Flywheel In 5 Steps</a><a href="#first-second-and-third-party-intent">First, Second And Third-Party Intent</a><a href="#signals-to-capture">Signals To Capture</a><a href="#scoring-table">Scoring Table</a><a href="#outreach-by-signal">Outreach By Signal</a><a href="#learning-loop">Learning Loop</a><a href="#privacy-and-platform-rules">Privacy And Platform Rules</a><a href="#faq">FAQ</a></div>
+<div class="sticky"><div class="box"><h3>Free 15-Minute Call</h3><p>Bring your current funnel. We'll pick the first step to rebuild.</p><a class="sbtn" href="https://meetings-eu1.hubspot.com/dben-simon">Book a call</a></div></div></aside>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/">Danit Ben Simon</a>
+      <div class="foot-links">
+        <a href="mailto:danitbensimon@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/danitbensimon">LinkedIn</a>
+        <a href="https://www.youtube.com/@danitbensimon-b2bmarketingai">YouTube</a>
+        <a href="https://github.com/danitbensimon">GitHub</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Danit Ben Simon</p>
+  </div>
+</footer>
+
+
+<!-- LinkedIn Insight Tag -->
+<script type="text/javascript">
+_linkedin_partner_id = "9952346";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9952346&fmt=gif" />
+</noscript></body>
+</html>
