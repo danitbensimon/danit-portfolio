@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Walked Into AWS re:Invent With Pipeline: Case Study | Danit Ben Simon</title>
+<meta name="description" content="How a B2B software service with no booth booked 340% more meetings at AWS re:Invent 2026 than at its previous conference: challenge, solution, results and lessons.">
+<meta name="author" content="Danit Ben Simon">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://danitbensimon.com/case-studies/aws-reinvent-2026/">
+<link rel="icon" type="image/png" sizes="180x180" href="/assets/favicon-180.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Danit Ben Simon">
+<meta property="og:title" content="Walked Into AWS re:Invent With Pipeline: Case Study">
+<meta property="og:description" content="How a B2B software service with no booth booked 340% more meetings at AWS re:Invent 2026 than at its previous conference: challenge, solution, results and lessons.">
+<meta property="og:url" content="https://danitbensimon.com/case-studies/aws-reinvent-2026/">
+<meta property="og:image" content="https://danitbensimon.com/assets/og-share-2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261125b">
+<style>
+.cs{max-width:1120px;margin:0 auto;padding:56px 24px 80px}
+.cs h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(36px,5vw,58px);line-height:1.1;letter-spacing:0;margin:12px 0 18px;max-width:900px}
+.cs h2{font-family:Marcellus,serif;font-weight:400;font-size:clamp(28px,3.4vw,36px);line-height:1.2;letter-spacing:0;margin:0 0 18px}
+.cs h3{font-family:inherit;font-weight:600;font-size:21px;margin:0 0 4px}
+.cs p,.cs li{font-size:20px;line-height:1.6}
+.cs p{margin:0 0 16px}
+.cs .kicker{font-size:18px;color:var(--accent);font-weight:600;margin:0}
+.cs .intro{font-size:22px;color:var(--muted);max-width:780px;margin:0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:44px 0;padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:clamp(52px,7vw,80px);line-height:1;color:var(--accent);margin-bottom:10px}
+.nums span{font-size:20px;line-height:1.4;display:block}
+.cols{display:grid;grid-template-columns:320px minmax(0,1fr);gap:64px;align-items:start}
+.snap{position:sticky;top:120px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:26px}
+.snap h2{font-size:26px;margin-bottom:8px}
+.snap dt{font-size:18px;font-weight:600;padding-top:14px}
+.snap dd{margin:0;font-size:18px;line-height:1.5;color:var(--muted);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.snap dl div:last-child dd{border:0;padding-bottom:0}
+.story section{padding:0 0 52px;scroll-margin-top:120px}
+.story ul{margin:0 0 0 22px}.story li{margin-bottom:10px}
+.steps{list-style:none;margin:0!important;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 58px;margin:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-4px;font-family:Marcellus,serif;font-size:36px;line-height:1.1;color:var(--accent)}
+.cs table{width:100%;border-collapse:collapse;margin:0 0 28px}
+.cs th,.cs td{text-align:left;vertical-align:top;font-size:19px;line-height:1.45;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.cs th{font-weight:600}
+.cs figure{margin:0}.cs figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.cs figcaption{font-size:18px;color:var(--muted);margin-top:10px}
+.cs blockquote{border-left:4px solid var(--accent);padding:4px 0 4px 26px;margin:0}
+.cs blockquote p{font-family:Marcellus,serif;font-size:27px;line-height:1.4}
+.cs cite{font-style:normal;font-size:18px;color:var(--muted)}
+.story .end{border-top:1px solid var(--line);padding-top:44px}
+.end .btn{margin-top:8px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr);gap:44px}.snap{position:static}.nums{grid-template-columns:1fr;gap:26px}}
+@media(max-width:560px){header.nav .brand{font-size:22px}.cs{padding:36px 18px 60px}.cs th,.cs td{font-size:18px;padding-right:10px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-inner">
+<a class="brand" href="https://danitbensimon.com/">Danit Ben Simon</a>
+<nav><ul>
+<li><a href="/#services">Services</a></li>
+<li><a href="/gtm-tools/">GTM Tools</a></li>
+<li><a href="/meetings-for-conferences/">Meetings for Conferences</a></li>
+<li><a href="/blogs/">Blogs</a></li>
+</ul></nav>
+<a class="btn btn-primary" href="https://meetings-eu1.hubspot.com/dben-simon">Book a call</a>
+</div></header>
+<main class="cs">
+<p class="kicker">Case Study</p>
+<h1>Walked Into AWS re:Invent With Pipeline</h1>
+<p class="intro">A B2B software service filled its re:Invent week with 1:1 meetings, booked by phone, LinkedIn, email and WhatsApp before the event opened.</p>
+<div class="nums">
+<div><b>340%</b><span>more meetings than its previous conference</span></div>
+<div><b>60%</b><span>of contacts who picked up said yes to a meeting</span></div>
+<div><b>1st</b><span>flagship event with positive ROI</span></div>
+</div>
+<div class="cols">
+<aside class="snap"><h2>Snapshot</h2><dl>
+<div><dt>Client</dt><dd>B2B software service, 300+ B2B tech companies served since 2020</dd></div>
+<div><dt>Event</dt><dd>AWS re:Invent 2026, Las Vegas</dd></div>
+<div><dt>Location</dt><dd>A restaurant next to the event, with meetings through the week</dd></div>
+<div><dt>Goal</dt><dd>1:1 meetings with tech companies and AWS sellers</dd></div>
+<div><dt>Service</dt><dd>Meeting booking before the event</dd></div>
+<div><dt>Channels</dt><dd>Phone, LinkedIn, email and WhatsApp</dd></div>
+<div><dt>Event spend</dt><dd>$50K+ on tickets, flights and dinners</dd></div>
+</dl></aside>
+<div class="story">
+<section id="challenge"><h2>Challenge</h2>
+<p>The company had booked its own meetings for its previous conference. Results were poor, and it considered canceling conferences altogether.</p>
+<p>re:Invent raised the stakes. The company was spending $50K+ on the event and had no booth to bring people in.</p>
+<ul>
+<li><b>Low awareness:</b> most contacts had never heard of the company.</li>
+<li><b>2 audiences:</b> tech companies and AWS sellers, spread across time zones.</li>
+<li><b>Hard to reach by phone:</b> 60% of phone numbers on the list went to voicemail.</li>
+</ul></section>
+<section id="solution"><h2>Solution</h2>
+<ol class="steps">
+<li><h3>A List Of Confirmed Attendees</h3>We contacted people who had already confirmed they were going to re:Invent.</li>
+<li><h3>A Restaurant As Home Base</h3>The client sat at a restaurant next to the event for the whole week. We booked meetings there from Monday to Thursday, so contacts could pick a day and time that suited them.</li>
+<li><h3>1 Simple Message On 4 Channels</h3>We cut the pitch down to a short message and used it by phone, LinkedIn, email and WhatsApp.</li>
+<li><h3>Calls At High Volume</h3>2 trained callers made 100 call attempts an hour to get past voicemail and reach people live.</li>
+<li><h3>Reminders Before Each Meeting</h3>Booked contacts got a calendar invite with the day, time and place, then reminders ahead of the meeting.</li>
+</ol></section>
+<section id="results"><h2>Results</h2>
+<table><thead><tr><th scope="col"></th><th scope="col">Previous Conference</th><th scope="col">AWS re:Invent 2026</th></tr></thead><tbody>
+<tr><th scope="row">Booking</th><td>By the company itself</td><td>By our team</td></tr>
+<tr><th scope="row">Meetings</th><td>Poor results</td><td><b>340% more</b></td></tr>
+<tr><th scope="row">ROI</th><td>Not positive</td><td><b>Positive</b>, a first for a flagship event</td></tr>
+</tbody></table>
+<figure><img src="calendar-blurred.jpg" width="1000" height="929" alt="Client calendar for AWS re:Invent week, filled with meetings from Monday to Thursday, with names blurred"><figcaption>Client calendar during re:Invent week: back-to-back meetings from 10 AM to 5 PM, Monday to Thursday. Names are blurred.</figcaption></figure></section>
+<section id="quote"><blockquote><p>&ldquo;I was skeptical about the results cold outreach could bring. For our AWS re:Invent week, her team booked meetings with senior leaders who run teams at enterprise companies, and the results surprised me.&rdquo;</p><cite>VP Marketing, B2B software service</cite></blockquote></section>
+<section id="lessons"><h2>Lessons</h2>
+<ul>
+<li><b>Call first.</b> Phone booked 4x the meetings of LinkedIn.</li>
+<li><b>Skip the booth if you have to.</b> A restaurant next to the event gave contacts 1 clear place to meet through the week.</li>
+<li><b>Start before the event.</b> Meetings were booked before re:Invent opened.</li>
+</ul></section>
+<section class="end" id="next" style="padding-bottom:0"><h2>Book Meetings At A Conference</h2>
+<p>Tell us which event you're going to and who you want to meet there.</p>
+<a class="btn btn-primary" href="https://meetings-eu1.hubspot.com/dben-simon">Book a call</a></section>
+</div></div>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="https://danitbensimon.com/">Danit Ben Simon</a>
+<div class="foot-links"><a href="https://www.linkedin.com/in/danitbensimon">LinkedIn</a><a href="https://danitbensimon.com/">danitbensimon.com</a></div></div></div></footer>
+<!-- LinkedIn Insight Tag -->
+<script type="text/javascript">
+_linkedin_partner_id = "9952346";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9952346&fmt=gif" />
+</noscript>
+
+</body>
+</html>
+
